@@ -5,7 +5,7 @@
 <h1 align="center">Marouane Abdeldjalil OULAD ALI</h1>
 
 <p align="center">
-  <b>AI Engineer · PhD Researcher · Software Developer</b>
+  <b>AI Engineer &amp; Doctoral Researcher</b>
 </p>
 
 <p align="center">
